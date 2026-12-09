@@ -1,0 +1,14 @@
+PASS  116 PNG files exist with the exact pixel size (missing 0, wrong 0)
+PASS  all 99 required kit files present
+PASS  social, apple-touch, android, maskable, mstile sizes are exact
+PASS  inverted master = 1-cell ink border + exact cell inverse of d1b (all 256 inner cells differ, border all ink)
+PASS  primary/svg/mark-black.svg rasterises to its cell map (16x16)
+PASS  inverted/svg/mark-black.svg rasterises to its cell map (18x18)
+PASS  18 SVGs: no <text>, wordmark outlined
+PASS  18 SVGs: at most 3 colours each
+PASS  16/32/48 px mono PNGs: every cell is a k x k block of one colour, alpha only 0/255 (k = 1/2/3)
+PASS  primary/web/favicon.ico has 3 sizes [16, 32, 48]
+PASS  inverted/web/favicon.ico has 3 sizes [16, 32, 48]
+PASS  42 wallpapers: exact size; dual: one mark per half, none on the seam; phone: mark within 12%..92% of the height
+
+RESULT: ALL PASS

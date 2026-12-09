@@ -1,0 +1,715 @@
+{
+ "files": [
+  {
+   "path": "brand-guide.md",
+   "pixels": null,
+   "sha256": "6dc9b433b8db51ebb47d886a3b46b8bb1cbb32d7eebfd8d2a8f30873c83b5c7f"
+  },
+  {
+   "path": "brand-guide.png",
+   "pixels": "1600x2480",
+   "sha256": "9f7dfc056d57d361e80fd4e8e93342d8ccb3a6ac483e27fe21a93f3ff9e9c613"
+  },
+  {
+   "path": "contact-sheet.png",
+   "pixels": "2600x3410",
+   "sha256": "fb6b78967fff138ae1877b1537908652bbbc42af5e0f63d5bd157580ee952afe"
+  },
+  {
+   "path": "inverted/extension/icon-128.png",
+   "pixels": "128x128",
+   "sha256": "d20dc3cb78cb8b3ff2d748c8599f1f804a852e56072dac9df232199431aac79d"
+  },
+  {
+   "path": "inverted/extension/icon-16.png",
+   "pixels": "16x16",
+   "sha256": "ee4a62313bae94214ef468fef1f9b0691d85cb2c6e653f203687dd67de9dcfa9"
+  },
+  {
+   "path": "inverted/extension/icon-32.png",
+   "pixels": "32x32",
+   "sha256": "632ed78a7c06b05c155677b9f78bf23380327abf1429d6fecd4f1fc07546af93"
+  },
+  {
+   "path": "inverted/extension/icon-48.png",
+   "pixels": "48x48",
+   "sha256": "83a258bd97b3706aef53074eaf6e0b0a2eabf3fdd4eb29fe1a31460d77ecac59"
+  },
+  {
+   "path": "inverted/png/mark-1024-dark.png",
+   "pixels": "1024x1024",
+   "sha256": "fb9f3a1900cd41bef29deed4cff5d29f67b8d19bc8d686d0e45b173d5abc2bb8"
+  },
+  {
+   "path": "inverted/png/mark-1024-light.png",
+   "pixels": "1024x1024",
+   "sha256": "60ae06144f250270720f4c057b1b4e39cf3333c96c22961e4bf6e3c69fd00da9"
+  },
+  {
+   "path": "inverted/png/mark-128-dark.png",
+   "pixels": "128x128",
+   "sha256": "f4991ba729542ff1349de275231d95c198a11fd1c4c604d989f18687a1650bd9"
+  },
+  {
+   "path": "inverted/png/mark-128-light.png",
+   "pixels": "128x128",
+   "sha256": "c6b90e99972108cc80287f08a4d8dbe365beeb6ba6839614c0ee2b2557a2dcbe"
+  },
+  {
+   "path": "inverted/png/mark-16-dark.png",
+   "pixels": "16x16",
+   "sha256": "a8b8b15e02fd148296a8a5f304b96d6aa2ce3b1e561b857ba0fd3c73fca2d8e1"
+  },
+  {
+   "path": "inverted/png/mark-16-light.png",
+   "pixels": "16x16",
+   "sha256": "7b61a3bb6333632648c8c59ef00af2a67372170e62dd72914b52251a94435f77"
+  },
+  {
+   "path": "inverted/png/mark-192-dark.png",
+   "pixels": "192x192",
+   "sha256": "0bba6917fdf94750b4230a982daede6228c7bd65c7b37c6178fce3a90aa895b2"
+  },
+  {
+   "path": "inverted/png/mark-192-light.png",
+   "pixels": "192x192",
+   "sha256": "928c182da7cbb643b27a97fa876259d5127a5069e396834e5e43bf1a1d41677f"
+  },
+  {
+   "path": "inverted/png/mark-256-dark.png",
+   "pixels": "256x256",
+   "sha256": "1cd12ac2b5b0e3dc282ec83d397f2c07204a3639f93e899d83f38ce235f0289d"
+  },
+  {
+   "path": "inverted/png/mark-256-light.png",
+   "pixels": "256x256",
+   "sha256": "db8d87a64ba38ee661266740ac1693064100d9f08b67e61e1da5bee82a70ed48"
+  },
+  {
+   "path": "inverted/png/mark-32-dark.png",
+   "pixels": "32x32",
+   "sha256": "00bb407ba74d98954ee118496d7153fd025006ccb947f929dae458f56a4176b3"
+  },
+  {
+   "path": "inverted/png/mark-32-light.png",
+   "pixels": "32x32",
+   "sha256": "f908150fdcdb59f0390344f8bf3a3760345f07cd54a197e06e8288ea0c8024d9"
+  },
+  {
+   "path": "inverted/png/mark-48-dark.png",
+   "pixels": "48x48",
+   "sha256": "657c2fc7373dc74f7b9c1937b128312cffef3ee214a6dfd5c8a1de9e02cee4e8"
+  },
+  {
+   "path": "inverted/png/mark-48-light.png",
+   "pixels": "48x48",
+   "sha256": "c20a5b3284c001aa8295c523eb2c501881de7b2b2cb3b71b79acabdcbaa01fec"
+  },
+  {
+   "path": "inverted/png/mark-512-dark.png",
+   "pixels": "512x512",
+   "sha256": "b43a39bbb74a948b43b5807ad4cd3f680c6871ce5b40d13e6a9c4fa6a0390ff7"
+  },
+  {
+   "path": "inverted/png/mark-512-light.png",
+   "pixels": "512x512",
+   "sha256": "c0785b1b27169cfabb31ca749de5b0b072c0e27687f672cc384de54b3651bc54"
+  },
+  {
+   "path": "inverted/png/mark-64-dark.png",
+   "pixels": "64x64",
+   "sha256": "c74c9956b0da18b0db0c31ed2f8eb7d02a53e811723985002024c678080b80b7"
+  },
+  {
+   "path": "inverted/png/mark-64-light.png",
+   "pixels": "64x64",
+   "sha256": "e89cec75c63b7293c1b6a44e34bdb37b8aaa99eed6ba8334262bd9c9f23e769d"
+  },
+  {
+   "path": "inverted/png/mark-96-dark.png",
+   "pixels": "96x96",
+   "sha256": "e85c7a4a0529a235b2ec9b7f2ade99c347eed8b0d2fb36bb06102c7a1adb200d"
+  },
+  {
+   "path": "inverted/png/mark-96-light.png",
+   "pixels": "96x96",
+   "sha256": "eed474c9fea53abd4f100410eb9b9d6441a55779b96a22162037e66e21ef225c"
+  },
+  {
+   "path": "inverted/social/avatar-500.png",
+   "pixels": "500x500",
+   "sha256": "67f943d9196aa3745341461f15bde149a8529cc5e45edf0d6294695ef2639e82"
+  },
+  {
+   "path": "inverted/social/github-social-dark.png",
+   "pixels": "1280x640",
+   "sha256": "9d080a1448447b7ec807083b2316b2f6f500523c6fe6f579cf06867edb77a47f"
+  },
+  {
+   "path": "inverted/social/github-social-light.png",
+   "pixels": "1280x640",
+   "sha256": "b9d4e8bb48292f89ee35689a8250150a612548960c69372da6b02cf4c01f3a37"
+  },
+  {
+   "path": "inverted/social/og-dark.png",
+   "pixels": "1200x630",
+   "sha256": "c294f7e0b2153ad734fac0f3d2e43fbe42d6c2dc5c87efd9035236b0e50d8efe"
+  },
+  {
+   "path": "inverted/social/og-light.png",
+   "pixels": "1200x630",
+   "sha256": "f4cc25526787edf46b66ff28feca89752aa12ffe811f2f506623ef12aa0c1b35"
+  },
+  {
+   "path": "inverted/social/twitter-dark.png",
+   "pixels": "1200x600",
+   "sha256": "39dae71d919000fd179d3cf843abb60f4ec8604bab84ec0b908a88268f1b823e"
+  },
+  {
+   "path": "inverted/social/twitter-light.png",
+   "pixels": "1200x600",
+   "sha256": "f8913680f0577e14d498101ad751f69893cf584c5b06f92909935940f3768707"
+  },
+  {
+   "path": "inverted/svg/favicon.svg",
+   "pixels": "viewBox 1080x1080",
+   "sha256": "eeb589ab7f8ef4cb8f2560da7811d3ad23d22201fd84b28d912bcfde8eb3bf71"
+  },
+  {
+   "path": "inverted/svg/lockup-horizontal-dark.svg",
+   "pixels": "viewBox 3234x1080",
+   "sha256": "66415636339624742de82495b5ce38315f49c553f287684a8d51bd692c4ad15b"
+  },
+  {
+   "path": "inverted/svg/lockup-horizontal-light.svg",
+   "pixels": "viewBox 3234x1080",
+   "sha256": "5fd15f72d4d0282c01facff1b5224002c64a24b222c43f45638867c2e6814210"
+  },
+  {
+   "path": "inverted/svg/lockup-stacked-dark.svg",
+   "pixels": "viewBox 1404x1606",
+   "sha256": "20e94eb0a9726f0ab418b1a5cb18b0642bf60edfac4e2dfd9148c778f9ab16ad"
+  },
+  {
+   "path": "inverted/svg/lockup-stacked-light.svg",
+   "pixels": "viewBox 1404x1606",
+   "sha256": "120866da52e623555eb4ec1ae1c908c3cc5a43b294793129b624730348468a6c"
+  },
+  {
+   "path": "inverted/svg/mark-black.svg",
+   "pixels": "viewBox 1080x1080",
+   "sha256": "3b48a400bd64c46a72a9938579169c72b3a891098f363f12456f4b3c847f5c54"
+  },
+  {
+   "path": "inverted/svg/mark-white.svg",
+   "pixels": "viewBox 1080x1080",
+   "sha256": "93c48addbf594e27d15221748396807e6b770fd91fe453d71daf7f2c9a4e449a"
+  },
+  {
+   "path": "inverted/svg/mark.svg",
+   "pixels": "viewBox 1080x1080",
+   "sha256": "54dd3557a836aed1f75c37155647a9a3e1d50999c781ca9b1b6ce3bf8eef17fd"
+  },
+  {
+   "path": "inverted/svg/mask-icon.svg",
+   "pixels": "viewBox 1080x1080",
+   "sha256": "3b48a400bd64c46a72a9938579169c72b3a891098f363f12456f4b3c847f5c54"
+  },
+  {
+   "path": "inverted/web/android-chrome-192.png",
+   "pixels": "192x192",
+   "sha256": "8adfade98b336efc8a83a10ff9a4f2711848ff0bbd280d868d877a1fb1459060"
+  },
+  {
+   "path": "inverted/web/android-chrome-512.png",
+   "pixels": "512x512",
+   "sha256": "89509b059f54371bf10a157a97a2153c409cc2e270c2a0d565919105771062d0"
+  },
+  {
+   "path": "inverted/web/apple-touch-icon.png",
+   "pixels": "180x180",
+   "sha256": "b5a9040519565b9d2b511efab2ad56f3be5ce0b68f71bc38847683d229673600"
+  },
+  {
+   "path": "inverted/web/favicon.ico",
+   "pixels": "16x16,32x32,48x48",
+   "sha256": "bb7f62e9992950c27d045abfa39bee946f02b58bb50372fefb0e7faeb3ab2220"
+  },
+  {
+   "path": "inverted/web/head-snippet.html",
+   "pixels": null,
+   "sha256": "c15aa5fc0ed0202e535b59845a7feab5defc5f7716d0b701c53ba8a23827a519"
+  },
+  {
+   "path": "inverted/web/maskable-512.png",
+   "pixels": "512x512",
+   "sha256": "406277fd9b7604589665e45a4d7e223186f7e0a36d5ffd83bca9fbec162fe2fc"
+  },
+  {
+   "path": "inverted/web/mstile-150.png",
+   "pixels": "150x150",
+   "sha256": "bcd130402bdefaa1dc5a378826c06290677c166e37388c52021f3f9d4237879f"
+  },
+  {
+   "path": "inverted/web/site.webmanifest",
+   "pixels": null,
+   "sha256": "1b2ff60a3a0805e22f3272c047507d9639c473ac2d21123fce837aab2fbebc64"
+  },
+  {
+   "path": "primary/extension/icon-128.png",
+   "pixels": "128x128",
+   "sha256": "3cbcaa89d0377a581424f84c47c511ec4e21856f4d365833cd4447baa42470e8"
+  },
+  {
+   "path": "primary/extension/icon-16.png",
+   "pixels": "16x16",
+   "sha256": "f0f4b7b97201943ef4d8058c23681c0d163a2f071805761ad28d1eefcae44d5e"
+  },
+  {
+   "path": "primary/extension/icon-32.png",
+   "pixels": "32x32",
+   "sha256": "0293de8ada266811aa8b9a5b423125bf8738646ae5975077c4ee56c6769836d6"
+  },
+  {
+   "path": "primary/extension/icon-48.png",
+   "pixels": "48x48",
+   "sha256": "bb2e663863320ea8de980c650b59cf72cb8608970393350c38f4924721496465"
+  },
+  {
+   "path": "primary/png/mark-1024-dark.png",
+   "pixels": "1024x1024",
+   "sha256": "52bb3cc8b302599af8434f08fa6acf8d23f0bb4fa5821ba3c34708c6e7976351"
+  },
+  {
+   "path": "primary/png/mark-1024-light.png",
+   "pixels": "1024x1024",
+   "sha256": "1b502d219501024d8febae42c86ca5480f62195f75868b55af13f06161c4830c"
+  },
+  {
+   "path": "primary/png/mark-128-dark.png",
+   "pixels": "128x128",
+   "sha256": "b3c55554f83301c03312e1ab7d43004c4be1eca4cfe444276eae08ff8db246b2"
+  },
+  {
+   "path": "primary/png/mark-128-light.png",
+   "pixels": "128x128",
+   "sha256": "8ea66eb6b7cbb235753602dad33212738b74863643dde1287e3974acf78492d5"
+  },
+  {
+   "path": "primary/png/mark-16-dark.png",
+   "pixels": "16x16",
+   "sha256": "2bc584bd5f33cc1b14ddfc9c792b35f11dcb35480ae23ce0f81c2f678561c169"
+  },
+  {
+   "path": "primary/png/mark-16-light.png",
+   "pixels": "16x16",
+   "sha256": "afe689568e1ec9af3021d120b5fa70b2773e9d916e7a7eb78d95ffbdb516da27"
+  },
+  {
+   "path": "primary/png/mark-192-dark.png",
+   "pixels": "192x192",
+   "sha256": "5871e810bb6d3bd2e5ff9542adc97706ca27965e8e1b353b9da2c019f806cbc9"
+  },
+  {
+   "path": "primary/png/mark-192-light.png",
+   "pixels": "192x192",
+   "sha256": "feacb4550372a33b964c8365a009ddb4a127846b9248b96a0f56c6cc04b086e6"
+  },
+  {
+   "path": "primary/png/mark-256-dark.png",
+   "pixels": "256x256",
+   "sha256": "5a2c9fe41b594099a3810ed1d638ec008e04bdcaa9d553c52dccbd3a7b622a63"
+  },
+  {
+   "path": "primary/png/mark-256-light.png",
+   "pixels": "256x256",
+   "sha256": "ed9001078b1c0ba9734350bc95f3a3a381d223771015a8b6060743b3e3d81e25"
+  },
+  {
+   "path": "primary/png/mark-32-dark.png",
+   "pixels": "32x32",
+   "sha256": "260bf3abc7131fb10d85d352e291e1a0995e8e237d9eb15d0edad95ab6185e2e"
+  },
+  {
+   "path": "primary/png/mark-32-light.png",
+   "pixels": "32x32",
+   "sha256": "e9ed7cd92264012c2376f3a0e6bacdf6e272fb31a859859183f216ea679c3eff"
+  },
+  {
+   "path": "primary/png/mark-48-dark.png",
+   "pixels": "48x48",
+   "sha256": "b17bc9708d48af4e2aa0e9f393e2996011d19f5717d1f016c14e582f8ab30510"
+  },
+  {
+   "path": "primary/png/mark-48-light.png",
+   "pixels": "48x48",
+   "sha256": "dc09fd1e643127451cb54b455348c34917454fa10ab3b61a314fd0abc6f29a5f"
+  },
+  {
+   "path": "primary/png/mark-512-dark.png",
+   "pixels": "512x512",
+   "sha256": "286d86d4f15f60dba62cc0ea6209c9e450ec11854d3bf1e8c2e542a219410b2e"
+  },
+  {
+   "path": "primary/png/mark-512-light.png",
+   "pixels": "512x512",
+   "sha256": "8ab666904dd61f1b4352a80c6998b94f615b0fbebc2eb1d1a8562ef13202ab97"
+  },
+  {
+   "path": "primary/png/mark-64-dark.png",
+   "pixels": "64x64",
+   "sha256": "5f7537141f9f88eb10934e25ffac1afcfc69777b6af6513c594bfc90c90545ce"
+  },
+  {
+   "path": "primary/png/mark-64-light.png",
+   "pixels": "64x64",
+   "sha256": "0e646ecaba879a4511d05da516ac5c4e8ba7749aee46e9a3a085eb4e0f8405af"
+  },
+  {
+   "path": "primary/png/mark-96-dark.png",
+   "pixels": "96x96",
+   "sha256": "6d8b3adfe35716c2f5d2d61a5ebd7508105f908870e4a512aedf557b564f2101"
+  },
+  {
+   "path": "primary/png/mark-96-light.png",
+   "pixels": "96x96",
+   "sha256": "4f96fc064ed561094f4fe6e35f2abe115f3603d3e23ca9be0445dcea09894769"
+  },
+  {
+   "path": "primary/social/avatar-500.png",
+   "pixels": "500x500",
+   "sha256": "70149c9f633c9f8c423ba22fe7bb098aaf9f03f4a8557644f757b1a7d8b5163b"
+  },
+  {
+   "path": "primary/social/github-social-dark.png",
+   "pixels": "1280x640",
+   "sha256": "dd5a0605ad1b84631978584deb8dc962bccf4f8bbdc0d7a2a491bdb3c45ab6c2"
+  },
+  {
+   "path": "primary/social/github-social-light.png",
+   "pixels": "1280x640",
+   "sha256": "e2c8aa46d178307a91b88f6823f3a22b526a1fd3f301740801192b06685754ea"
+  },
+  {
+   "path": "primary/social/og-dark.png",
+   "pixels": "1200x630",
+   "sha256": "f693e40e8993ea19e80408b6e4db1c782f2f766f7eec8a44a053883673c69676"
+  },
+  {
+   "path": "primary/social/og-light.png",
+   "pixels": "1200x630",
+   "sha256": "24d2ee3dfdce618c63012af60959eac0052e6157277685748fd24fcf44170b4a"
+  },
+  {
+   "path": "primary/social/twitter-dark.png",
+   "pixels": "1200x600",
+   "sha256": "ff1cf5592661e6d13d9c0db9352826439755173216a6b1d923ba65b873e4ab22"
+  },
+  {
+   "path": "primary/social/twitter-light.png",
+   "pixels": "1200x600",
+   "sha256": "9cf5ab0c8c2bf803fd7dfa97732074242aa5de091b35317f6a6f22c33dcfb0fe"
+  },
+  {
+   "path": "primary/svg/favicon.svg",
+   "pixels": "viewBox 960x960",
+   "sha256": "fae5d3a8794ee96ef7bc282bcaa2b7d152de93e3775d19ccdaf5b44f800a1fc2"
+  },
+  {
+   "path": "primary/svg/lockup-horizontal-dark.svg",
+   "pixels": "viewBox 3114x960",
+   "sha256": "176bb3457d0497f35a02bac7d5aacf8d581595db211c16f236497cd36a6b8e49"
+  },
+  {
+   "path": "primary/svg/lockup-horizontal-light.svg",
+   "pixels": "viewBox 3114x960",
+   "sha256": "788a23a48f0c079648316279e9685b1222f31533bb0ad280de482652d1a6b103"
+  },
+  {
+   "path": "primary/svg/lockup-stacked-dark.svg",
+   "pixels": "viewBox 1248x1427",
+   "sha256": "b2baa6cef44ddb41098658c1b14ab3f5b924eea41938bd8fe05be62e28561ca9"
+  },
+  {
+   "path": "primary/svg/lockup-stacked-light.svg",
+   "pixels": "viewBox 1248x1427",
+   "sha256": "2dd9bd7456fe58da0f522e2e33dad02bed2059f71070575e8935ffec77c311c2"
+  },
+  {
+   "path": "primary/svg/mark-black.svg",
+   "pixels": "viewBox 960x960",
+   "sha256": "e6bed53646135cae8ebad4c4279735a36331051e670bf64d5e6a32f81c90c2ee"
+  },
+  {
+   "path": "primary/svg/mark-white.svg",
+   "pixels": "viewBox 960x960",
+   "sha256": "7b34b1cd2a4848058a10c0f536dd7770386cf730255efe9283bfc41641b9dfbd"
+  },
+  {
+   "path": "primary/svg/mark.svg",
+   "pixels": "viewBox 960x960",
+   "sha256": "eafdcf680ba82ba4e0461bba2ff6dd9e61b196afc3967bbb10e22e33ec0a93dc"
+  },
+  {
+   "path": "primary/svg/mask-icon.svg",
+   "pixels": "viewBox 960x960",
+   "sha256": "e6bed53646135cae8ebad4c4279735a36331051e670bf64d5e6a32f81c90c2ee"
+  },
+  {
+   "path": "primary/web/android-chrome-192.png",
+   "pixels": "192x192",
+   "sha256": "cd014b43ed6f383f8167fd55b32465b03119007c96096c6e36eff2e74bc64844"
+  },
+  {
+   "path": "primary/web/android-chrome-512.png",
+   "pixels": "512x512",
+   "sha256": "309284b32680fe1c1d56b3edcf28bc96c6ea5e67c0788b30141c8cac776afffb"
+  },
+  {
+   "path": "primary/web/apple-touch-icon.png",
+   "pixels": "180x180",
+   "sha256": "aa7b01e7e303d4f79aff3fdb68f65f4da9e6e4535f2453672dbd7edb20e5aad8"
+  },
+  {
+   "path": "primary/web/favicon.ico",
+   "pixels": "16x16,32x32,48x48",
+   "sha256": "879b1173aaee104e74823deab84f98f8b482d8b1616801420529b233ad8b634f"
+  },
+  {
+   "path": "primary/web/head-snippet.html",
+   "pixels": null,
+   "sha256": "81795c919b35b2c0827a058857562b9c1ef75b75f43b00635b92b5978ec81c44"
+  },
+  {
+   "path": "primary/web/maskable-512.png",
+   "pixels": "512x512",
+   "sha256": "37a10e0205bed33dc1f5c9fe6ae4f8781a9e23cf762efc0eee5cbdb8c6241e53"
+  },
+  {
+   "path": "primary/web/mstile-150.png",
+   "pixels": "150x150",
+   "sha256": "25d5c4c46bc945a13beaeb784e9ac36c18ca6049f5baa36d52ce3bbda59fb0b9"
+  },
+  {
+   "path": "primary/web/site.webmanifest",
+   "pixels": null,
+   "sha256": "9c066105b272a19b2bd7f122ce20257116abc4d568cc4f25437dceb248a352b2"
+  },
+  {
+   "path": "self-check.txt",
+   "pixels": null,
+   "sha256": "9b067f4ef9a960b31358f89e8dcaf1f89a453b31b062d405fc317455cf3b92a5"
+  },
+  {
+   "path": "wallpapers/dual-5120x1440-inverted-dark-hero.png",
+   "pixels": "5120x1440",
+   "sha256": "775462eaf1c5da4eb1ebef2550e22fc4fc458479e71c4d2912d66e1bf0968a2e"
+  },
+  {
+   "path": "wallpapers/dual-5120x1440-inverted-light-hero.png",
+   "pixels": "5120x1440",
+   "sha256": "1b8d76ab6e860097901d883820c355c8953192c6d35b6b428ab9780f7e177937"
+  },
+  {
+   "path": "wallpapers/dual-5120x1440-primary-dark-corner.png",
+   "pixels": "5120x1440",
+   "sha256": "3a5abe736b7a4009109691e7bb813b7d598880f61650a833a38c5310e6f38e81"
+  },
+  {
+   "path": "wallpapers/dual-5120x1440-primary-dark-hero.png",
+   "pixels": "5120x1440",
+   "sha256": "371c346a05b3ec25cfdafcdc9afe0024d460ba16ef2126f038cd9f785c5a7e22"
+  },
+  {
+   "path": "wallpapers/dual-5120x1440-primary-light-corner.png",
+   "pixels": "5120x1440",
+   "sha256": "e4993c186d0a2782788e6a20b5c0b0ad517804863a10d6ffe6868fe315f3afde"
+  },
+  {
+   "path": "wallpapers/dual-5120x1440-primary-light-hero.png",
+   "pixels": "5120x1440",
+   "sha256": "9505b9e51b0e88c98984c342fd111b0fc8aede2e5700e6ba9cd917434cefd822"
+  },
+  {
+   "path": "wallpapers/dual-7680x2160-inverted-dark-hero.png",
+   "pixels": "7680x2160",
+   "sha256": "bc7be46b3e0292d16d8dbdf4d491e46f5e73ec65823e2293b20b6f8a4ad7868d"
+  },
+  {
+   "path": "wallpapers/dual-7680x2160-inverted-light-hero.png",
+   "pixels": "7680x2160",
+   "sha256": "cb33d96b39bed67b37239e250230585d9ccc50bc5cc235eac8e7f7093156375d"
+  },
+  {
+   "path": "wallpapers/dual-7680x2160-primary-dark-corner.png",
+   "pixels": "7680x2160",
+   "sha256": "3383d1883fbb39be0517ec17b92930939a9510430b81188a2a2e1bb582a3fcf3"
+  },
+  {
+   "path": "wallpapers/dual-7680x2160-primary-dark-hero.png",
+   "pixels": "7680x2160",
+   "sha256": "f80b778493d1f7c9f8d4ed2306d572558290e8473b139257072ddcf09a4aa744"
+  },
+  {
+   "path": "wallpapers/dual-7680x2160-primary-light-corner.png",
+   "pixels": "7680x2160",
+   "sha256": "c5437a0324c564f220f6f7d9ac33af74dbc833de5cab4e74451deaf5a546355b"
+  },
+  {
+   "path": "wallpapers/dual-7680x2160-primary-light-hero.png",
+   "pixels": "7680x2160",
+   "sha256": "8fa7604e35d86d0a9bb7ef6342fa0bade7a8cd86d55011c20694c0702d02a7ed"
+  },
+  {
+   "path": "wallpapers/pc-1920x1080-inverted-dark-hero.png",
+   "pixels": "1920x1080",
+   "sha256": "4337423aeafe1395af1e1a44a10f8e809e7ec8a083c9057e436e70cddce05a9e"
+  },
+  {
+   "path": "wallpapers/pc-1920x1080-inverted-light-hero.png",
+   "pixels": "1920x1080",
+   "sha256": "6bc8e1249147f5e33c1c8ab43735e4fa500d9d913310ea4d8d3d79fd8e729b24"
+  },
+  {
+   "path": "wallpapers/pc-1920x1080-primary-dark-corner.png",
+   "pixels": "1920x1080",
+   "sha256": "50f5609a47df49105dc74c0b896e9a0caae9d9c47607ea114c4b30a0827213c3"
+  },
+  {
+   "path": "wallpapers/pc-1920x1080-primary-dark-hero.png",
+   "pixels": "1920x1080",
+   "sha256": "c7c6bdc87bb1eb23eae8a978995a8c0d1c5e4f5247c8ad257a5f7f74da18cdbf"
+  },
+  {
+   "path": "wallpapers/pc-1920x1080-primary-light-corner.png",
+   "pixels": "1920x1080",
+   "sha256": "bee5bccc7e9a3bae4ae4cbac02a28c6a04ff85997229ef2686e2e897fb713d08"
+  },
+  {
+   "path": "wallpapers/pc-1920x1080-primary-light-hero.png",
+   "pixels": "1920x1080",
+   "sha256": "9dadc7595416824048f9970de0aabc4ebab90dcb13756c7a18983a6199a62458"
+  },
+  {
+   "path": "wallpapers/pc-2560x1440-inverted-dark-hero.png",
+   "pixels": "2560x1440",
+   "sha256": "0ca59209cf6c54c52f721947acbb3a7ee7c7e02e242f4c363124b193f102299a"
+  },
+  {
+   "path": "wallpapers/pc-2560x1440-inverted-light-hero.png",
+   "pixels": "2560x1440",
+   "sha256": "77d0cbbcdc25d2f9aeeba88b635930543c191be564e5848a61ff526f3efa9c45"
+  },
+  {
+   "path": "wallpapers/pc-2560x1440-primary-dark-corner.png",
+   "pixels": "2560x1440",
+   "sha256": "93f1a865b0b4dc80794dca156f4f7094e152463596c47f10390d8e582a565dcb"
+  },
+  {
+   "path": "wallpapers/pc-2560x1440-primary-dark-hero.png",
+   "pixels": "2560x1440",
+   "sha256": "b53ccbe2cded974c8d8fbaa23870511682da2f2e02388ee6c20e22d4d2073258"
+  },
+  {
+   "path": "wallpapers/pc-2560x1440-primary-light-corner.png",
+   "pixels": "2560x1440",
+   "sha256": "44b5cdb2d346aa0aa1bb9a3ae23854d7352c271f632bdc10c280a2cff994e48f"
+  },
+  {
+   "path": "wallpapers/pc-2560x1440-primary-light-hero.png",
+   "pixels": "2560x1440",
+   "sha256": "e17cb154614eb502f55ababbd666e5810dbb37837197f4544896ae0b8fb2f409"
+  },
+  {
+   "path": "wallpapers/pc-3840x2160-inverted-dark-hero.png",
+   "pixels": "3840x2160",
+   "sha256": "bd769bb9ff43f6ac71d23bdf25eff18535bb41e9db7e91119acf3d4e4b96b335"
+  },
+  {
+   "path": "wallpapers/pc-3840x2160-inverted-light-hero.png",
+   "pixels": "3840x2160",
+   "sha256": "8804eb80b4e0c9292471005b3cf48a399bdc7baa6a934732a8e83d637056a691"
+  },
+  {
+   "path": "wallpapers/pc-3840x2160-primary-dark-corner.png",
+   "pixels": "3840x2160",
+   "sha256": "8a4cfe7368d118cd53e808140abf68fe78fe469872072ddef9c82285c0353300"
+  },
+  {
+   "path": "wallpapers/pc-3840x2160-primary-dark-hero.png",
+   "pixels": "3840x2160",
+   "sha256": "7ed33ef491a55f7e38f805a4c941df24d073745f97e17d3daacef53761b81b3a"
+  },
+  {
+   "path": "wallpapers/pc-3840x2160-primary-light-corner.png",
+   "pixels": "3840x2160",
+   "sha256": "f6a29cbbe0fbcc830eb22cf2c57579b034822ad135b48b92bfcc1b7fd2b78016"
+  },
+  {
+   "path": "wallpapers/pc-3840x2160-primary-light-hero.png",
+   "pixels": "3840x2160",
+   "sha256": "2f42edf517dd0800616ae57bfe78f8856ac5f1bc5abcdc44af54010a04e31988"
+  },
+  {
+   "path": "wallpapers/phone-1179x2556-inverted-dark-hero.png",
+   "pixels": "1179x2556",
+   "sha256": "2bdcc58f3e6d92435ba5569dbdbf8fec897a630d6a58a8303918ade8af3f4b18"
+  },
+  {
+   "path": "wallpapers/phone-1179x2556-inverted-light-hero.png",
+   "pixels": "1179x2556",
+   "sha256": "510f2e4840e96b7bec54b6800c859e6ea4655c218ec334dc564ea6d80a3d89c3"
+  },
+  {
+   "path": "wallpapers/phone-1179x2556-primary-dark-corner.png",
+   "pixels": "1179x2556",
+   "sha256": "36fb800bb67db740702bc5634c5ee8a400bad4f1e59f9d71936e30aeb70ca241"
+  },
+  {
+   "path": "wallpapers/phone-1179x2556-primary-dark-hero.png",
+   "pixels": "1179x2556",
+   "sha256": "3ffb9830d7aec402340db54a9a298a97c20486e7accbd1526186cca11ddae578"
+  },
+  {
+   "path": "wallpapers/phone-1179x2556-primary-light-corner.png",
+   "pixels": "1179x2556",
+   "sha256": "7679ddcb7bf7fa130a050836a0dd5bf316968f6ecf4735f5cb4fc686e620ec46"
+  },
+  {
+   "path": "wallpapers/phone-1179x2556-primary-light-hero.png",
+   "pixels": "1179x2556",
+   "sha256": "26c494a23b7fbffb0bed8741a28269d6ed27c5dea27626fe3216ea7c1282c1e4"
+  },
+  {
+   "path": "wallpapers/phone-1440x3200-inverted-dark-hero.png",
+   "pixels": "1440x3200",
+   "sha256": "4737f4627e738f542cc25dd8533dfcf93723ed526194c460317fabce4674671d"
+  },
+  {
+   "path": "wallpapers/phone-1440x3200-inverted-light-hero.png",
+   "pixels": "1440x3200",
+   "sha256": "d96ebdbabd89f5da8adc422861aef6e9f61ad3da9d07315182d56fc117142e39"
+  },
+  {
+   "path": "wallpapers/phone-1440x3200-primary-dark-corner.png",
+   "pixels": "1440x3200",
+   "sha256": "95daf55e18a95ff2f4cc529e41823928a9e724539a76a05527ec95122a7cc1f8"
+  },
+  {
+   "path": "wallpapers/phone-1440x3200-primary-dark-hero.png",
+   "pixels": "1440x3200",
+   "sha256": "7608d3691e4c21e179a6ed85a58ed93e95db2902bd4ee68c3d7a08bbc8efe6ab"
+  },
+  {
+   "path": "wallpapers/phone-1440x3200-primary-light-corner.png",
+   "pixels": "1440x3200",
+   "sha256": "de273d2318ed9e251d3a660b0f0a1720bd3d7bfb7625e6f723d30a61a056ce43"
+  },
+  {
+   "path": "wallpapers/phone-1440x3200-primary-light-hero.png",
+   "pixels": "1440x3200",
+   "sha256": "0e5575ae3909924ef70646ec3d7770f321011e5c57bbe195737e50d30a2db008"
+  }
+ ],
+ "count": 142
+}

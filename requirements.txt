@@ -1,0 +1,7 @@
+# Pinned to the versions the kit was built and verified with (Python 3.14, Windows).
+Pillow==13.0.0
+fonttools==4.69.1
+resvg_py==0.5.0
+uharfbuzz==0.57.0
+skia-pathops==0.9.2
+brotli==1.2.1
