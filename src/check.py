@@ -2,8 +2,9 @@
 import re
 import struct
 from core import *
+from PIL import ImageChops
 
-def run(out, expect, svgs, reg):
+def run(out, expect, svgs, reg, mono):
     lines, bad = [], 0
 
     def ok(cond, msg):
@@ -109,6 +110,27 @@ def run(out, expect, svgs, reg):
             if bb is None or bb[1] < 0.12 * H or bb[3] > 0.92 * H:
                 wbad.append((r["path"], f"phone mark {bb} outside safe band"))
     ok(not wbad, f"{len(reg)} wallpapers: exact size; dual: one mark per half, none on the seam; phone: mark within 12%..92% of the height" + ("" if not wbad else f" {wbad[:4]}"))
+    # mono wallpapers: exactly two colours, mark inside the frame, one mark per half on dual
+    mbad = []
+    for r in mono:
+        im = Image.open(out / r["path"]).convert("RGB")
+        if im.size != (r["w"], r["h"]):
+            mbad.append((r["path"], "size"))
+        cols = {c for _, c in im.getcolors(maxcolors=4)} if im.getcolors(maxcolors=4) else None
+        if cols is None or not cols <= {(0, 0, 0), (255, 255, 255)} or len(cols) != 2:
+            mbad.append((r["path"], f"colours {cols}"))
+        for x0, y0, x1, y1 in r["boxes"]:
+            if x0 < 0 or y0 < 0 or x1 > r["w"] or y1 > r["h"]:
+                mbad.append((r["path"], "mark outside canvas"))
+        if r["device"] == "dual":
+            seam = r["w"] // 2
+            if any(b[0] < seam < b[2] for b in r["boxes"]) or len(r["boxes"]) != 2:
+                mbad.append((r["path"], "dual layout"))
+        if r["device"] == "phone" and r["mode"] == "hero":
+            bb = ImageChops.difference(im, Image.new("RGB", im.size, (0, 0, 0))).getbbox()
+            if bb is None or bb[1] < 0.12 * r["h"] or bb[3] > 0.92 * r["h"]:
+                mbad.append((r["path"], f"phone mark {bb} outside safe band"))
+    ok(bool(mono) and not mbad, f"{len(mono)} mono wallpapers: exact size, only #000000 and #FFFFFF pixels (no anti-aliasing, no grey)" + ("" if not mbad else f" {mbad[:4]}"))
     lines.append("")
     lines.append(f"RESULT: {'ALL PASS' if bad == 0 else str(bad) + ' FAIL'}")
     return "\n".join(lines) + "\n"

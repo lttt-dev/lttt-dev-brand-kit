@@ -77,13 +77,16 @@ ink (inverted). The wordmark is Geist SemiBold, outlined.
   mstile-150, site.webmanifest, head-snippet.html.
 - `social/`: og (1200 x 630), twitter (1200 x 600), github-social (1280 x 640) in light and dark, avatar-500.
 - `extension/`: icon-16, 32, 48, 128.
-- `wallpapers/`: phone, desktop and dual-monitor, light and dark. See below.
+- `wallpapers/`: phone, desktop and dual-monitor, light and dark, plus a pure black / white set (`*-mono-black-*`). See below.
 
 ## Wallpapers
 
 The seal sits on a faint dot grid whose pitch is one seal cell, so the mark and the texture share a unit. `hero` is the seal at about a
 third of the screen height; `corner` is a small seal in a free corner. Phone: mark clear of the top 12%% and bottom 8%%. Dual monitor:
 one image across two screens, one seal per screen, nothing on the seam.
+
+The `mono-black` set is two colours only: #000000 and #FFFFFF, no grid, no grey, no anti-aliasing. It uses the inverted seal, so the frame
+reads as a white outline, the inside is black and the letters are white. Hero and corner layouts, same sizes as above.
 
 ## Do not
 
@@ -270,11 +273,11 @@ def contact_sheet(out):
             x += w + 20
         x += 40
     y += 240
-    d.text((40, y), "wallpapers (hero: primary light / dark, inverted light / dark; dual: primary dark, inverted light)", font=ft(28), fill=ink)
+    d.text((40, y), "wallpapers (hero: primary light / dark, inverted light / dark, mono black; dual: primary dark, inverted light)", font=ft(28), fill=ink)
     y += 50
     x = 40
     for rel in ("pc-2560x1440-primary-light-hero.png", "pc-2560x1440-primary-dark-hero.png", "pc-2560x1440-inverted-light-hero.png",
-                "pc-2560x1440-inverted-dark-hero.png"):
+                "pc-2560x1440-inverted-dark-hero.png", "pc-2560x1440-mono-black-hero.png"):
         t = Image.open(out / "wallpapers" / rel)
         t.thumbnail((600, 340))
         paste(t, x, y)

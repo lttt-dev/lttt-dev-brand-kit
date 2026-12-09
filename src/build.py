@@ -133,6 +133,15 @@ def wallpapers():
                                      "boxes": boxes})
 
 
+def mono_wallpapers():
+    for device, W, H in wall.SIZES:
+        for mode in ("hero", "corner"):
+            im, boxes = wall.build_mono(device, W, H, mode)
+            rel = f"wallpapers/{device}-{W}x{H}-mono-black-{mode}.png"
+            put_png(rel, im, True)
+            wall.MONO.append({"path": rel, "device": device, "w": W, "h": H, "mode": mode, "boxes": boxes})
+
+
 def manifest():
     files = []
     for p in sorted(OUT.rglob("*")):
@@ -161,8 +170,9 @@ def main():
     for v in VARIANTS:
         kit(v)
     wallpapers()
+    mono_wallpapers()
     guide.write(OUT, put_png, put_text, EXPECT)
-    res = check.run(OUT, EXPECT, SVGS, wall.REG)
+    res = check.run(OUT, EXPECT, SVGS, wall.REG, wall.MONO)
     (OUT / "self-check.txt").write_text(res, encoding="utf-8", newline="\n")
     n = manifest() + 1
     print(res)

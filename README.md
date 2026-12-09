@@ -15,7 +15,7 @@ The wordmark is "lttt.dev" in Geist SemiBold, outlined to paths (no `<text>` in 
 
 ## File map
 
-`kit/` is generated; do not edit it by hand.
+AI agents and contributors: read `AGENTS.md` first. `kit/` is generated; do not edit it by hand.
 
 ```
 kit/
@@ -29,6 +29,7 @@ kit/
     extension/        icon-{16,32,48,128}.png
   inverted/           see above
   wallpapers/         {phone,pc,dual}-<W>x<H>-<variant>-<theme>-{hero,corner}.png
+                      {phone,pc,dual}-<W>x<H>-mono-black-{hero,corner}.png (only #000000 and #FFFFFF, no grid, no grey)
   brand-guide.md      rules and do / don't
   brand-guide.png     the guide as one image
   contact-sheet.png   everything at a glance
@@ -43,7 +44,7 @@ src/
   core.py      variants, colours, SVG and bitmap helpers
   geom.py      rectangles, union and path-to-SVG (skia-pathops)
   wordmark.py  Geist text outlined to SVG paths (uharfbuzz + fontTools)
-  wall.py      wallpapers
+  wall.py      wallpapers (themed, and the two-colour mono-black set)
   guide.py     brand-guide.md / .png and contact-sheet.png
   check.py     the self-check
 fonts/         Geist.ttf and OFL.txt
