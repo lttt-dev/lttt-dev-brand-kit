@@ -179,6 +179,10 @@ def run(out, expect, svgs, reg, mono, halves):
         if any(len(h.getcolors(maxcolors=1 << 16) or [0, 0]) < 2 for h in (L, R)):
             hbad.append((r["span"], "a half is blank"))
     ok(bool(halves) and not hbad, f"{len(halves)} dual span images split into -left / -right halves that rebuild the span pixel for pixel" + ("" if not hbad else f" {hbad[:4]}"))
+    # removed wallpapers stay removed
+    import wall
+    back = sorted(n for n in wall.SKIP if (out / "wallpapers" / n).exists())
+    ok(not back, f"{len(wall.SKIP)} removed wallpapers are absent" + ("" if not back else f" {back[:4]}"))
     lines.append("")
     lines.append(f"RESULT: {'ALL PASS' if bad == 0 else str(bad) + ' FAIL'}")
     return "\n".join(lines) + "\n"

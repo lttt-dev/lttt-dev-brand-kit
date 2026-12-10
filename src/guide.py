@@ -276,7 +276,7 @@ def contact_sheet(out):
             x += w + 20
         x += 40
     y += 240
-    d.text((40, y), "wallpapers (hero: primary light / dark, inverted light / dark, mono black; dual: primary dark, inverted light)", font=ft(28), fill=ink)
+    d.text((40, y), "wallpapers (hero: primary light / dark, inverted light / dark, mono black; dual: inverted dark / light hero, primary dark span)", font=ft(28), fill=ink)
     y += 50
     x = 40
     for rel in ("pc-2560x1440-primary-light-hero.png", "pc-2560x1440-primary-dark-hero.png", "pc-2560x1440-inverted-light-hero.png",
@@ -287,7 +287,7 @@ def contact_sheet(out):
         x += 620
     y += 360
     x = 40
-    for rel in ("dual-5120x1440-primary-dark-hero.png", "dual-5120x1440-inverted-light-hero.png", "dual-5120x1440-primary-dark-span.png"):
+    for rel in ("dual-5120x1440-inverted-dark-hero.png", "dual-5120x1440-inverted-light-hero.png", "dual-5120x1440-primary-dark-span.png"):
         t = Image.open(out / "wallpapers" / rel)
         t.thumbnail((820, 300))
         paste(t, x, y)

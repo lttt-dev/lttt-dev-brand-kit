@@ -9,6 +9,14 @@ SIZES = [("phone", 1179, 2556), ("phone", 1440, 3200), ("pc", 1920, 1080), ("pc"
 REG = []
 HALVES = []  # dual span split into -left / -right
 MONO = []  # the pure black / white set  # layout records for the self-check
+# Wallpapers the owner removed (2026-12-10). The build never writes these; check.py confirms they stay absent.
+SKIP = frozenset(
+    [f"dual-5120x1440-{v}-{m}.png" for v in ("mono-black", "primary-light")
+     for m in ("hero", "corner-tl", "corner-tr", "corner-bl", "corner-br")]
+    + [f"dual-5120x1440-primary-dark-{m}.png" for m in ("hero", "corner-tl", "corner-tr", "corner-bl")]
+    + [f"dual-7680x2160-{v}-{m}.png" for v in ("mono-black", "primary-light", "primary-dark")
+       for m in ("hero", "corner-tl", "corner-tr", "corner-bl", "corner-br")]
+    + [f"dual-7680x2160-inverted-{t}-hero.png" for t in ("light", "dark")])
 CORNERS = ("tl", "tr", "bl", "br")
 MODES = ("hero",) + tuple(f"corner-{k}" for k in CORNERS)
 DUAL_MODES = MODES + ("span",)

@@ -137,8 +137,10 @@ def wallpapers():
                 for mode in wall.modes(device):
                     if mode.startswith("corner") and v == "inverted":
                         continue
-                    im, boxes = wall.build(device, W, H, v, t, mode)
                     rel = f"wallpapers/{device}-{W}x{H}-{v}-{t}-{mode}.png"
+                    if rel.split("/")[-1] in wall.SKIP:
+                        continue
+                    im, boxes = wall.build(device, W, H, v, t, mode)
                     put_png(rel, im, True)
                     if mode == "span":
                         put_halves(rel, im)
@@ -149,8 +151,10 @@ def wallpapers():
 def mono_wallpapers():
     for device, W, H in wall.SIZES:
         for mode in wall.modes(device):
-            im, boxes = wall.build_mono(device, W, H, mode)
             rel = f"wallpapers/{device}-{W}x{H}-mono-black-{mode}.png"
+            if rel.split("/")[-1] in wall.SKIP:
+                continue
+            im, boxes = wall.build_mono(device, W, H, mode)
             put_png(rel, im, True)
             if mode == "span":
                 put_halves(rel, im)
