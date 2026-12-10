@@ -3,7 +3,7 @@
   {
    "path": "brand-guide.md",
    "pixels": null,
-   "sha256": "28ea1ba0429f4a6661dedf7e9cb1f0faf2187dd48470e6b943f7dc677cfd5ad6"
+   "sha256": "4008a113e7a191fe86fbc01904b5047452414a131637d32535da0cb3addc00b8"
   },
   {
    "path": "brand-guide.png",
@@ -13,7 +13,7 @@
   {
    "path": "contact-sheet.png",
    "pixels": "2600x3410",
-   "sha256": "b6a98e6eb0f4904ff3b619e2eb172f437eebd9b7eb263b68756a9ba14f9dc5ac"
+   "sha256": "eec5db7d48a54ca5e6a417b6617f79f738c591a90c3027018ad916949715156e"
   },
   {
    "path": "inverted/extension/icon-128.png",
@@ -498,7 +498,7 @@
   {
    "path": "self-check.txt",
    "pixels": null,
-   "sha256": "3b3f1f36cbfd118bb37a73a0d5f8420aa5df6e572c8bb559baff45533e2548a1"
+   "sha256": "8244fbb808093ffbe17efdad141d4b12386ba3163d63785ffd36e34c9e65838f"
   },
   {
    "path": "wallpapers/dual-5120x1440-inverted-dark-hero.png",
@@ -506,12 +506,57 @@
    "sha256": "775462eaf1c5da4eb1ebef2550e22fc4fc458479e71c4d2912d66e1bf0968a2e"
   },
   {
+   "path": "wallpapers/dual-5120x1440-inverted-dark-span-left.png",
+   "pixels": "2560x1440",
+   "sha256": "94e1937a1fdb44429fdfd1509916478974c99a20e85a5794531f9bcfc406ccdd"
+  },
+  {
+   "path": "wallpapers/dual-5120x1440-inverted-dark-span-right.png",
+   "pixels": "2560x1440",
+   "sha256": "fde0e65cec299998873bcc2f5d942c99a66d993149400e9d31b8f627ed7ae0e8"
+  },
+  {
+   "path": "wallpapers/dual-5120x1440-inverted-dark-span.png",
+   "pixels": "5120x1440",
+   "sha256": "ff897b5dfbc585f7effc97483a3afe4407226f7b739d96fee8d6512f831bc978"
+  },
+  {
    "path": "wallpapers/dual-5120x1440-inverted-light-hero.png",
    "pixels": "5120x1440",
    "sha256": "1b8d76ab6e860097901d883820c355c8953192c6d35b6b428ab9780f7e177937"
   },
   {
-   "path": "wallpapers/dual-5120x1440-mono-black-corner.png",
+   "path": "wallpapers/dual-5120x1440-inverted-light-span-left.png",
+   "pixels": "2560x1440",
+   "sha256": "3c0fb13895c493dbb3dbaec9083b4cd847a0c32dadb5c8ebc2c1ad6660a99c0f"
+  },
+  {
+   "path": "wallpapers/dual-5120x1440-inverted-light-span-right.png",
+   "pixels": "2560x1440",
+   "sha256": "ae0064c9a68df65e924606869012e48364f6e65dcad464753debe35b5f037dad"
+  },
+  {
+   "path": "wallpapers/dual-5120x1440-inverted-light-span.png",
+   "pixels": "5120x1440",
+   "sha256": "b7b8bc97d2fc23ee499da5dae72bb9c9ae9a6b07cd552c8f9b266591f1f985c3"
+  },
+  {
+   "path": "wallpapers/dual-5120x1440-mono-black-corner-bl.png",
+   "pixels": "5120x1440",
+   "sha256": "9d3f82ea66b5f4f27cf8e6b61e59919b4e13b4075da10653e95f5ba108638e80"
+  },
+  {
+   "path": "wallpapers/dual-5120x1440-mono-black-corner-br.png",
+   "pixels": "5120x1440",
+   "sha256": "3ec4df6ed67f8e67cccaf9dcb1729d57dd9fdca114424bad31d01a539c0834ce"
+  },
+  {
+   "path": "wallpapers/dual-5120x1440-mono-black-corner-tl.png",
+   "pixels": "5120x1440",
+   "sha256": "3345496b6ad6eb7b753e0e8776fb3da069c99fa085bb8b0ebacb9313ef84a4c7"
+  },
+  {
+   "path": "wallpapers/dual-5120x1440-mono-black-corner-tr.png",
    "pixels": "5120x1440",
    "sha256": "b432c7f6c3d550113aaad43714ba9df0a61b6a4ac351fdf92ad5c3b669d9a3a1"
   },
@@ -521,7 +566,37 @@
    "sha256": "d4caea4161a1c4559c454a38bdafc3c35973b3dcd4fe38fc4536e65d850844dd"
   },
   {
-   "path": "wallpapers/dual-5120x1440-primary-dark-corner.png",
+   "path": "wallpapers/dual-5120x1440-mono-black-span-left.png",
+   "pixels": "2560x1440",
+   "sha256": "b24c499c47d135ec8119b2b1dbc04a27e689e6e1b90953f0a37a993fbbba8a2e"
+  },
+  {
+   "path": "wallpapers/dual-5120x1440-mono-black-span-right.png",
+   "pixels": "2560x1440",
+   "sha256": "8b3e1a65138f30271a0ab171e52d2914cc5071791d3476cf500da1d12deb3dd5"
+  },
+  {
+   "path": "wallpapers/dual-5120x1440-mono-black-span.png",
+   "pixels": "5120x1440",
+   "sha256": "8272c06bed5bb1f684f3d78763548ada3f5aa68f2e46cfd642ce89e402b18d9a"
+  },
+  {
+   "path": "wallpapers/dual-5120x1440-primary-dark-corner-bl.png",
+   "pixels": "5120x1440",
+   "sha256": "cd896d99585f4d3483730629dfa2cc889a499a7fd44d81ca6766937fc391898a"
+  },
+  {
+   "path": "wallpapers/dual-5120x1440-primary-dark-corner-br.png",
+   "pixels": "5120x1440",
+   "sha256": "ee444b19e5febb7392e62f9b33149358f438098aa6e074d03784b4b558fd41a3"
+  },
+  {
+   "path": "wallpapers/dual-5120x1440-primary-dark-corner-tl.png",
+   "pixels": "5120x1440",
+   "sha256": "b62e157a9a7a2c1a0454e0541a8fc95c5b0aa12c90419cf350e2ab1b3df3f290"
+  },
+  {
+   "path": "wallpapers/dual-5120x1440-primary-dark-corner-tr.png",
    "pixels": "5120x1440",
    "sha256": "3a5abe736b7a4009109691e7bb813b7d598880f61650a833a38c5310e6f38e81"
   },
@@ -531,7 +606,37 @@
    "sha256": "371c346a05b3ec25cfdafcdc9afe0024d460ba16ef2126f038cd9f785c5a7e22"
   },
   {
-   "path": "wallpapers/dual-5120x1440-primary-light-corner.png",
+   "path": "wallpapers/dual-5120x1440-primary-dark-span-left.png",
+   "pixels": "2560x1440",
+   "sha256": "7acc044ce109c433c9bdc35a00112ca0049a5125b91afd7fd3dc2a40085c7bc9"
+  },
+  {
+   "path": "wallpapers/dual-5120x1440-primary-dark-span-right.png",
+   "pixels": "2560x1440",
+   "sha256": "bde01cb12e87bcef04af4bdceb0c11632e0a24da892b131c2cde925f236ca96f"
+  },
+  {
+   "path": "wallpapers/dual-5120x1440-primary-dark-span.png",
+   "pixels": "5120x1440",
+   "sha256": "eb51b975abc7ce53a36cd82c00aa1b68a7672c17ce47b7ac3f5c1e46ef74ef9e"
+  },
+  {
+   "path": "wallpapers/dual-5120x1440-primary-light-corner-bl.png",
+   "pixels": "5120x1440",
+   "sha256": "8615cb1f4e0711ab56c4e68052bb503ec4e3f801b54e9b6057aa0263bf59bdcb"
+  },
+  {
+   "path": "wallpapers/dual-5120x1440-primary-light-corner-br.png",
+   "pixels": "5120x1440",
+   "sha256": "feccb7dadbfb36f99825e53002800d82c9253919576cfd436c87b07c400a3e40"
+  },
+  {
+   "path": "wallpapers/dual-5120x1440-primary-light-corner-tl.png",
+   "pixels": "5120x1440",
+   "sha256": "b67cdaaae75b2b2743f72d14fee375382fb4c2cab2abbaca31ffa7c91c93fe6e"
+  },
+  {
+   "path": "wallpapers/dual-5120x1440-primary-light-corner-tr.png",
    "pixels": "5120x1440",
    "sha256": "e4993c186d0a2782788e6a20b5c0b0ad517804863a10d6ffe6868fe315f3afde"
   },
@@ -541,9 +646,39 @@
    "sha256": "9505b9e51b0e88c98984c342fd111b0fc8aede2e5700e6ba9cd917434cefd822"
   },
   {
+   "path": "wallpapers/dual-5120x1440-primary-light-span-left.png",
+   "pixels": "2560x1440",
+   "sha256": "97c8c0186611e0453cb55337c19f8c83f57796c5e42011f0c7941d7e526a7044"
+  },
+  {
+   "path": "wallpapers/dual-5120x1440-primary-light-span-right.png",
+   "pixels": "2560x1440",
+   "sha256": "794dc4fcc886e0d1bf3a191dd65e47f66b9c275908dc18ef75b32b9825062180"
+  },
+  {
+   "path": "wallpapers/dual-5120x1440-primary-light-span.png",
+   "pixels": "5120x1440",
+   "sha256": "8fe045112902377eb8cb4ac7aa964deea34ed7a3f0062df98be4857140db8b61"
+  },
+  {
    "path": "wallpapers/dual-7680x2160-inverted-dark-hero.png",
    "pixels": "7680x2160",
    "sha256": "bc7be46b3e0292d16d8dbdf4d491e46f5e73ec65823e2293b20b6f8a4ad7868d"
+  },
+  {
+   "path": "wallpapers/dual-7680x2160-inverted-dark-span-left.png",
+   "pixels": "3840x2160",
+   "sha256": "f0017a13bfff23feefe8cc425166dcdabf0cdcac8cdcf2042a7750662d2e359a"
+  },
+  {
+   "path": "wallpapers/dual-7680x2160-inverted-dark-span-right.png",
+   "pixels": "3840x2160",
+   "sha256": "81247e77b92554b05a2272372f0effe5c2bdbba67167557b3623bfa0919cb03f"
+  },
+  {
+   "path": "wallpapers/dual-7680x2160-inverted-dark-span.png",
+   "pixels": "7680x2160",
+   "sha256": "8e9c277463bd9575dcf1cc8557d4c9c08b268d9c704b3b61e8140798de5c0488"
   },
   {
    "path": "wallpapers/dual-7680x2160-inverted-light-hero.png",
@@ -551,7 +686,37 @@
    "sha256": "cb33d96b39bed67b37239e250230585d9ccc50bc5cc235eac8e7f7093156375d"
   },
   {
-   "path": "wallpapers/dual-7680x2160-mono-black-corner.png",
+   "path": "wallpapers/dual-7680x2160-inverted-light-span-left.png",
+   "pixels": "3840x2160",
+   "sha256": "5e07fa96ccbf18782c1cd8c407e2e10a4fd1618740c3ce8dc40c463363ab17b0"
+  },
+  {
+   "path": "wallpapers/dual-7680x2160-inverted-light-span-right.png",
+   "pixels": "3840x2160",
+   "sha256": "be49c53b14c7914dfa78f1af83ec74189108bcafc69d2a40684b4f13b5af8217"
+  },
+  {
+   "path": "wallpapers/dual-7680x2160-inverted-light-span.png",
+   "pixels": "7680x2160",
+   "sha256": "6e9dca449b5e5a2ef14ce5f7c7fa894573bddbd21a13f7c7a9f360ddc49e0989"
+  },
+  {
+   "path": "wallpapers/dual-7680x2160-mono-black-corner-bl.png",
+   "pixels": "7680x2160",
+   "sha256": "a1017d0ab6ee8ac83ca00be47c00e4194c3f11399699a57a61d08e1c531ceb78"
+  },
+  {
+   "path": "wallpapers/dual-7680x2160-mono-black-corner-br.png",
+   "pixels": "7680x2160",
+   "sha256": "877237338c7b201befffdfd30b50cdb6bb3e71df69ae4f3da81899c1fc0badf3"
+  },
+  {
+   "path": "wallpapers/dual-7680x2160-mono-black-corner-tl.png",
+   "pixels": "7680x2160",
+   "sha256": "409fc3a245d131566b293514e61b8ad017ae85e34e773e8f945b256519bcb1b0"
+  },
+  {
+   "path": "wallpapers/dual-7680x2160-mono-black-corner-tr.png",
    "pixels": "7680x2160",
    "sha256": "b03e17866e47e66715afb9e6f5869124284d330f86c2ff734c840bfedf910818"
   },
@@ -561,7 +726,37 @@
    "sha256": "2325d4ec19d84a8153b4f70f12f9241c9489b62d7a4b0043cccf681755e4501f"
   },
   {
-   "path": "wallpapers/dual-7680x2160-primary-dark-corner.png",
+   "path": "wallpapers/dual-7680x2160-mono-black-span-left.png",
+   "pixels": "3840x2160",
+   "sha256": "d5590f4ce6aef2cb952a663da84498ad7023ad6bbe9073fc8a447e87f62a55cc"
+  },
+  {
+   "path": "wallpapers/dual-7680x2160-mono-black-span-right.png",
+   "pixels": "3840x2160",
+   "sha256": "41e95769cea4038b6e3dd8602368fd416cec61cfa1ddbb16eb40592c0670596f"
+  },
+  {
+   "path": "wallpapers/dual-7680x2160-mono-black-span.png",
+   "pixels": "7680x2160",
+   "sha256": "ffcc6ca081eec1b398e8334e0ae630cf81b172a62c1d0f53324d64a9a1b7c56a"
+  },
+  {
+   "path": "wallpapers/dual-7680x2160-primary-dark-corner-bl.png",
+   "pixels": "7680x2160",
+   "sha256": "1533b9d78896dd5d0d59e8f035972116e64260c8620a2b2448658b1fe4131777"
+  },
+  {
+   "path": "wallpapers/dual-7680x2160-primary-dark-corner-br.png",
+   "pixels": "7680x2160",
+   "sha256": "5e3c301375505e6309fe9e9b84304b1a35db9cef256205c561e09d9499027fdd"
+  },
+  {
+   "path": "wallpapers/dual-7680x2160-primary-dark-corner-tl.png",
+   "pixels": "7680x2160",
+   "sha256": "cdfc4d9bdce24b55ccbb123c5bed81063fbedb329b497bcbf649793afbde69be"
+  },
+  {
+   "path": "wallpapers/dual-7680x2160-primary-dark-corner-tr.png",
    "pixels": "7680x2160",
    "sha256": "3383d1883fbb39be0517ec17b92930939a9510430b81188a2a2e1bb582a3fcf3"
   },
@@ -571,7 +766,37 @@
    "sha256": "f80b778493d1f7c9f8d4ed2306d572558290e8473b139257072ddcf09a4aa744"
   },
   {
-   "path": "wallpapers/dual-7680x2160-primary-light-corner.png",
+   "path": "wallpapers/dual-7680x2160-primary-dark-span-left.png",
+   "pixels": "3840x2160",
+   "sha256": "0a320c034000d5790b06a2953ee1c3cf585c8ae392da170186460a2440b2cac1"
+  },
+  {
+   "path": "wallpapers/dual-7680x2160-primary-dark-span-right.png",
+   "pixels": "3840x2160",
+   "sha256": "4c0c6f0dfc225c63bc0f79e3222ab056a6c1eb5d7491b05a665a7408c4ddcbe4"
+  },
+  {
+   "path": "wallpapers/dual-7680x2160-primary-dark-span.png",
+   "pixels": "7680x2160",
+   "sha256": "79c22ea1703a3eeeb6be6bd616e5e7fbd9df91200b0064d05a8a40ff8a2ecfc4"
+  },
+  {
+   "path": "wallpapers/dual-7680x2160-primary-light-corner-bl.png",
+   "pixels": "7680x2160",
+   "sha256": "9f9d3c84346ed6aabd142ca97e5b8c963ebe3d624716f0a8eee256fdabf9f548"
+  },
+  {
+   "path": "wallpapers/dual-7680x2160-primary-light-corner-br.png",
+   "pixels": "7680x2160",
+   "sha256": "05a51f155fb5f17658113b29e684c64e3ae582e448e9ac166de9af4b47343e0b"
+  },
+  {
+   "path": "wallpapers/dual-7680x2160-primary-light-corner-tl.png",
+   "pixels": "7680x2160",
+   "sha256": "3a75f1d089852cbd0f5afa77287247e10fb4af70a19cf968bfef0a8cf77da272"
+  },
+  {
+   "path": "wallpapers/dual-7680x2160-primary-light-corner-tr.png",
    "pixels": "7680x2160",
    "sha256": "c5437a0324c564f220f6f7d9ac33af74dbc833de5cab4e74451deaf5a546355b"
   },
@@ -579,6 +804,21 @@
    "path": "wallpapers/dual-7680x2160-primary-light-hero.png",
    "pixels": "7680x2160",
    "sha256": "8fa7604e35d86d0a9bb7ef6342fa0bade7a8cd86d55011c20694c0702d02a7ed"
+  },
+  {
+   "path": "wallpapers/dual-7680x2160-primary-light-span-left.png",
+   "pixels": "3840x2160",
+   "sha256": "144d45a3fdba0d92b043784fffd83f472dae8bbd333477ca383e7c54dcee0349"
+  },
+  {
+   "path": "wallpapers/dual-7680x2160-primary-light-span-right.png",
+   "pixels": "3840x2160",
+   "sha256": "9e222398e448b5e1fe156134d26d16807d8009be726e63d136bd6de0d18acda1"
+  },
+  {
+   "path": "wallpapers/dual-7680x2160-primary-light-span.png",
+   "pixels": "7680x2160",
+   "sha256": "86eda0cbcffc25d85cc4fdf52b3ef5b6d7b7956d7c6a8982417d1ecd22eba353"
   },
   {
    "path": "wallpapers/pc-1920x1080-inverted-dark-hero.png",
@@ -591,7 +831,22 @@
    "sha256": "6bc8e1249147f5e33c1c8ab43735e4fa500d9d913310ea4d8d3d79fd8e729b24"
   },
   {
-   "path": "wallpapers/pc-1920x1080-mono-black-corner.png",
+   "path": "wallpapers/pc-1920x1080-mono-black-corner-bl.png",
+   "pixels": "1920x1080",
+   "sha256": "e86ae49d12a1cd17b2018d0065eb95cf47a553daac7f5273223b2ccae9c0ea3c"
+  },
+  {
+   "path": "wallpapers/pc-1920x1080-mono-black-corner-br.png",
+   "pixels": "1920x1080",
+   "sha256": "40418d82d597e92350c9c970349faf1c4f31c3920e9bec16d38622d013cdc796"
+  },
+  {
+   "path": "wallpapers/pc-1920x1080-mono-black-corner-tl.png",
+   "pixels": "1920x1080",
+   "sha256": "e9758907a4f29a53efec493e2affa0b2b6774adbe9cd7da530c306a87da70a97"
+  },
+  {
+   "path": "wallpapers/pc-1920x1080-mono-black-corner-tr.png",
    "pixels": "1920x1080",
    "sha256": "3e4993f4a55a150f713f7d7d2cde37b92e5561b05dceb1f738a62e073bec7ac6"
   },
@@ -601,7 +856,22 @@
    "sha256": "9e082dab9285a09920342216747438065fb7485a0ec19e04d64c921fd9d90833"
   },
   {
-   "path": "wallpapers/pc-1920x1080-primary-dark-corner.png",
+   "path": "wallpapers/pc-1920x1080-primary-dark-corner-bl.png",
+   "pixels": "1920x1080",
+   "sha256": "805dfb09ba6548d15cb6e3599b6d82f59e494969f297417c4172b2dfeb42fe5f"
+  },
+  {
+   "path": "wallpapers/pc-1920x1080-primary-dark-corner-br.png",
+   "pixels": "1920x1080",
+   "sha256": "73021f41fdd741cb43e6eba409038f1c69b17c382081660165b1cfb94d37ce8a"
+  },
+  {
+   "path": "wallpapers/pc-1920x1080-primary-dark-corner-tl.png",
+   "pixels": "1920x1080",
+   "sha256": "c13618294c7ffa33aac55e6952fc25d81535503c86973b251868a9ab79e736c2"
+  },
+  {
+   "path": "wallpapers/pc-1920x1080-primary-dark-corner-tr.png",
    "pixels": "1920x1080",
    "sha256": "50f5609a47df49105dc74c0b896e9a0caae9d9c47607ea114c4b30a0827213c3"
   },
@@ -611,7 +881,22 @@
    "sha256": "c7c6bdc87bb1eb23eae8a978995a8c0d1c5e4f5247c8ad257a5f7f74da18cdbf"
   },
   {
-   "path": "wallpapers/pc-1920x1080-primary-light-corner.png",
+   "path": "wallpapers/pc-1920x1080-primary-light-corner-bl.png",
+   "pixels": "1920x1080",
+   "sha256": "7d4847cad503e833b5928ee91466c3081c963fb514250599d0a8490a8a1c8b7b"
+  },
+  {
+   "path": "wallpapers/pc-1920x1080-primary-light-corner-br.png",
+   "pixels": "1920x1080",
+   "sha256": "74b8bc31d68aae4f43a552f3ec488c2de2fdf0a681f4385e65aa1a96bce656fb"
+  },
+  {
+   "path": "wallpapers/pc-1920x1080-primary-light-corner-tl.png",
+   "pixels": "1920x1080",
+   "sha256": "c188d107ff375b4d3bee95b5c9036804ab6e538b03883b21acf78c88453b8cd5"
+  },
+  {
+   "path": "wallpapers/pc-1920x1080-primary-light-corner-tr.png",
    "pixels": "1920x1080",
    "sha256": "bee5bccc7e9a3bae4ae4cbac02a28c6a04ff85997229ef2686e2e897fb713d08"
   },
@@ -631,7 +916,22 @@
    "sha256": "77d0cbbcdc25d2f9aeeba88b635930543c191be564e5848a61ff526f3efa9c45"
   },
   {
-   "path": "wallpapers/pc-2560x1440-mono-black-corner.png",
+   "path": "wallpapers/pc-2560x1440-mono-black-corner-bl.png",
+   "pixels": "2560x1440",
+   "sha256": "2bca18114d900bd55960b737685870f7457f038f3e38a9eb1d8b94ae7e69a0c6"
+  },
+  {
+   "path": "wallpapers/pc-2560x1440-mono-black-corner-br.png",
+   "pixels": "2560x1440",
+   "sha256": "37501e9dd800abb9d8f2ac1d4b27882b0bccf4fa1f0a2ad1a246ea46dd4fab3c"
+  },
+  {
+   "path": "wallpapers/pc-2560x1440-mono-black-corner-tl.png",
+   "pixels": "2560x1440",
+   "sha256": "c5f8e8140edf32ce83f398b47b44d31f18b54bd5b3951e6aced515efa2e841ad"
+  },
+  {
+   "path": "wallpapers/pc-2560x1440-mono-black-corner-tr.png",
    "pixels": "2560x1440",
    "sha256": "b57fbd3b651922e0f052182380b0bbdd39daa154780f6fdc6351ee32c83b71ea"
   },
@@ -641,7 +941,22 @@
    "sha256": "16aa7215a5ba75df571da48cd93d8066b77caf0e716110fd681fc12fc7a9e222"
   },
   {
-   "path": "wallpapers/pc-2560x1440-primary-dark-corner.png",
+   "path": "wallpapers/pc-2560x1440-primary-dark-corner-bl.png",
+   "pixels": "2560x1440",
+   "sha256": "6b468a27b486a85035a1fe7ef16d34ac27d117443f2b7bd170dd3e14c5594ee1"
+  },
+  {
+   "path": "wallpapers/pc-2560x1440-primary-dark-corner-br.png",
+   "pixels": "2560x1440",
+   "sha256": "ed31a5ce6e9645e45099a6419b70673f0c8bfa9b1576b1d291fa2ad6ccd83e69"
+  },
+  {
+   "path": "wallpapers/pc-2560x1440-primary-dark-corner-tl.png",
+   "pixels": "2560x1440",
+   "sha256": "a6b070da0458743a2f6665ae920592b78892d85e5ed4302689f6202fcb9b5dd2"
+  },
+  {
+   "path": "wallpapers/pc-2560x1440-primary-dark-corner-tr.png",
    "pixels": "2560x1440",
    "sha256": "93f1a865b0b4dc80794dca156f4f7094e152463596c47f10390d8e582a565dcb"
   },
@@ -651,7 +966,22 @@
    "sha256": "b53ccbe2cded974c8d8fbaa23870511682da2f2e02388ee6c20e22d4d2073258"
   },
   {
-   "path": "wallpapers/pc-2560x1440-primary-light-corner.png",
+   "path": "wallpapers/pc-2560x1440-primary-light-corner-bl.png",
+   "pixels": "2560x1440",
+   "sha256": "aada4b09fa17d4c3e005a31ee74c814ba16e067f13b1c2d86ca41213bdf70cf5"
+  },
+  {
+   "path": "wallpapers/pc-2560x1440-primary-light-corner-br.png",
+   "pixels": "2560x1440",
+   "sha256": "e7eaffd86bcf8387b2c72ff4126d915960bfb1445c7d0ff9a5cc3746b4196395"
+  },
+  {
+   "path": "wallpapers/pc-2560x1440-primary-light-corner-tl.png",
+   "pixels": "2560x1440",
+   "sha256": "7114c0dfd748e60b2130288c019a52b4a63d331c3415acc60cf1e960000ba7c0"
+  },
+  {
+   "path": "wallpapers/pc-2560x1440-primary-light-corner-tr.png",
    "pixels": "2560x1440",
    "sha256": "44b5cdb2d346aa0aa1bb9a3ae23854d7352c271f632bdc10c280a2cff994e48f"
   },
@@ -671,7 +1001,22 @@
    "sha256": "8804eb80b4e0c9292471005b3cf48a399bdc7baa6a934732a8e83d637056a691"
   },
   {
-   "path": "wallpapers/pc-3840x2160-mono-black-corner.png",
+   "path": "wallpapers/pc-3840x2160-mono-black-corner-bl.png",
+   "pixels": "3840x2160",
+   "sha256": "0a5edf27028191b9c2640de348953a8410ab1fed78abe1eb955738e8b0445696"
+  },
+  {
+   "path": "wallpapers/pc-3840x2160-mono-black-corner-br.png",
+   "pixels": "3840x2160",
+   "sha256": "4c9c89e52c0c3d095a284879860f96b059b694e873f2bdfb7cc778442a1eb764"
+  },
+  {
+   "path": "wallpapers/pc-3840x2160-mono-black-corner-tl.png",
+   "pixels": "3840x2160",
+   "sha256": "f81e34dce43a62cb94d24b774c1c15e945dbbf70d504919ca6e88fe347ad9948"
+  },
+  {
+   "path": "wallpapers/pc-3840x2160-mono-black-corner-tr.png",
    "pixels": "3840x2160",
    "sha256": "1aae8f0d023e95332a6387899cb72bdbcdf325f0894a97ade4621b8ecda0a7a4"
   },
@@ -681,7 +1026,22 @@
    "sha256": "eaab42f81d4b88a8805258d034d3a3c90942de278e4f33cf4167704dd926fbd8"
   },
   {
-   "path": "wallpapers/pc-3840x2160-primary-dark-corner.png",
+   "path": "wallpapers/pc-3840x2160-primary-dark-corner-bl.png",
+   "pixels": "3840x2160",
+   "sha256": "6ec7b73d4aadee966ae65757606386bb5db6a508ce41e6d87dd1006cc43d7f91"
+  },
+  {
+   "path": "wallpapers/pc-3840x2160-primary-dark-corner-br.png",
+   "pixels": "3840x2160",
+   "sha256": "f6a172e1b813b49fae901c0e2c4c6488d338d6b5dbc764f1f043c7eae8690d36"
+  },
+  {
+   "path": "wallpapers/pc-3840x2160-primary-dark-corner-tl.png",
+   "pixels": "3840x2160",
+   "sha256": "6beeda682afc87604a32506913697bc652795a32c008fb478655d11b35c191a8"
+  },
+  {
+   "path": "wallpapers/pc-3840x2160-primary-dark-corner-tr.png",
    "pixels": "3840x2160",
    "sha256": "8a4cfe7368d118cd53e808140abf68fe78fe469872072ddef9c82285c0353300"
   },
@@ -691,7 +1051,22 @@
    "sha256": "7ed33ef491a55f7e38f805a4c941df24d073745f97e17d3daacef53761b81b3a"
   },
   {
-   "path": "wallpapers/pc-3840x2160-primary-light-corner.png",
+   "path": "wallpapers/pc-3840x2160-primary-light-corner-bl.png",
+   "pixels": "3840x2160",
+   "sha256": "5904866f5dcb580770229b119b55d5a4c6c0622933847ae612805bab4137b276"
+  },
+  {
+   "path": "wallpapers/pc-3840x2160-primary-light-corner-br.png",
+   "pixels": "3840x2160",
+   "sha256": "f5a0be20199eb9656fdd0d0b2ddec35c0425d2ddffc276f5e207a00c550203be"
+  },
+  {
+   "path": "wallpapers/pc-3840x2160-primary-light-corner-tl.png",
+   "pixels": "3840x2160",
+   "sha256": "80efb215bf0bd8178f2e23edbc577822ec4592316c3b285e1b8d0e724472bf93"
+  },
+  {
+   "path": "wallpapers/pc-3840x2160-primary-light-corner-tr.png",
    "pixels": "3840x2160",
    "sha256": "f6a29cbbe0fbcc830eb22cf2c57579b034822ad135b48b92bfcc1b7fd2b78016"
   },
@@ -711,9 +1086,24 @@
    "sha256": "510f2e4840e96b7bec54b6800c859e6ea4655c218ec334dc564ea6d80a3d89c3"
   },
   {
-   "path": "wallpapers/phone-1179x2556-mono-black-corner.png",
+   "path": "wallpapers/phone-1179x2556-mono-black-corner-bl.png",
    "pixels": "1179x2556",
-   "sha256": "af7678a1d08958fce22f5f3ac3af630b2f127c72deed4d7130f1f8aa752e1672"
+   "sha256": "5b1a915776a2447d0764204179b5043402d1c628085b445005997140cff0c75f"
+  },
+  {
+   "path": "wallpapers/phone-1179x2556-mono-black-corner-br.png",
+   "pixels": "1179x2556",
+   "sha256": "89901043586555b3a8b43608f981e502fd0e5691bdd6f034cc5d42c032fce792"
+  },
+  {
+   "path": "wallpapers/phone-1179x2556-mono-black-corner-tl.png",
+   "pixels": "1179x2556",
+   "sha256": "db1922f05deaeb5bb0f3ec654155b23afd4bc03dd34cb99e194b8625be76ae85"
+  },
+  {
+   "path": "wallpapers/phone-1179x2556-mono-black-corner-tr.png",
+   "pixels": "1179x2556",
+   "sha256": "9e516237de67d29bb63bee68eba4c400efcea924f9095033577d9e7d3633facf"
   },
   {
    "path": "wallpapers/phone-1179x2556-mono-black-hero.png",
@@ -721,9 +1111,24 @@
    "sha256": "d5e6e56817d02a23b65d6682b97381dfd3171221e7843d8836f44af3e3537249"
   },
   {
-   "path": "wallpapers/phone-1179x2556-primary-dark-corner.png",
+   "path": "wallpapers/phone-1179x2556-primary-dark-corner-bl.png",
    "pixels": "1179x2556",
-   "sha256": "36fb800bb67db740702bc5634c5ee8a400bad4f1e59f9d71936e30aeb70ca241"
+   "sha256": "fd50d8df4774f83258dba421160f9997a6af5cb389b94191a2a13b099dee1b08"
+  },
+  {
+   "path": "wallpapers/phone-1179x2556-primary-dark-corner-br.png",
+   "pixels": "1179x2556",
+   "sha256": "421d58cbae4e5340c42e5921a3b2c05e4067261f3dd89fb23167ec07b16b9f65"
+  },
+  {
+   "path": "wallpapers/phone-1179x2556-primary-dark-corner-tl.png",
+   "pixels": "1179x2556",
+   "sha256": "0238831573345368e1909ccc8dff1134d4fce44affe4006dc3149f95698845b0"
+  },
+  {
+   "path": "wallpapers/phone-1179x2556-primary-dark-corner-tr.png",
+   "pixels": "1179x2556",
+   "sha256": "e6f68f4076674739d57e1b7e22349107cf5e38c78fe4beeb18056437722b0a78"
   },
   {
    "path": "wallpapers/phone-1179x2556-primary-dark-hero.png",
@@ -731,9 +1136,24 @@
    "sha256": "3ffb9830d7aec402340db54a9a298a97c20486e7accbd1526186cca11ddae578"
   },
   {
-   "path": "wallpapers/phone-1179x2556-primary-light-corner.png",
+   "path": "wallpapers/phone-1179x2556-primary-light-corner-bl.png",
    "pixels": "1179x2556",
-   "sha256": "7679ddcb7bf7fa130a050836a0dd5bf316968f6ecf4735f5cb4fc686e620ec46"
+   "sha256": "556c2a0c6eae93fc0c03bd7d0fd08b1950337b1674495fc9a5f2a024fa8b47cd"
+  },
+  {
+   "path": "wallpapers/phone-1179x2556-primary-light-corner-br.png",
+   "pixels": "1179x2556",
+   "sha256": "ad29b1512deae1f1b5f5cb060c32ff4d4a7157886f7c73468add26209e6e9021"
+  },
+  {
+   "path": "wallpapers/phone-1179x2556-primary-light-corner-tl.png",
+   "pixels": "1179x2556",
+   "sha256": "6b0504ca60a040288f75a3dca60c5e7fc7c9e4a7cdb33742aae3fa1caab6bda5"
+  },
+  {
+   "path": "wallpapers/phone-1179x2556-primary-light-corner-tr.png",
+   "pixels": "1179x2556",
+   "sha256": "d93567998ab899e4bb6641f15ebe50197bd76fef0467f46ee00d4af91fcd8307"
   },
   {
    "path": "wallpapers/phone-1179x2556-primary-light-hero.png",
@@ -751,9 +1171,24 @@
    "sha256": "d96ebdbabd89f5da8adc422861aef6e9f61ad3da9d07315182d56fc117142e39"
   },
   {
-   "path": "wallpapers/phone-1440x3200-mono-black-corner.png",
+   "path": "wallpapers/phone-1440x3200-mono-black-corner-bl.png",
    "pixels": "1440x3200",
-   "sha256": "fe81570a76db6f3fd3788c8f5cae21855ea3df050db148af6e44ae5ba5c4c794"
+   "sha256": "97f2b14f31d5d330f2a8e097c03b7b0e2db8b1222d33f13ed6fb0ab199472d01"
+  },
+  {
+   "path": "wallpapers/phone-1440x3200-mono-black-corner-br.png",
+   "pixels": "1440x3200",
+   "sha256": "c6a87d71940956c16cd6ae9e3a7fd72bc1fb5feb77e6b506a059c21823b983e2"
+  },
+  {
+   "path": "wallpapers/phone-1440x3200-mono-black-corner-tl.png",
+   "pixels": "1440x3200",
+   "sha256": "05425382c221ca1f728b24ca63800f5139a01e713159ab39008437e5104617cb"
+  },
+  {
+   "path": "wallpapers/phone-1440x3200-mono-black-corner-tr.png",
+   "pixels": "1440x3200",
+   "sha256": "082723050ccb0d0af40ea93635d6d32ac94984fd1a4da118877f3d1457106689"
   },
   {
    "path": "wallpapers/phone-1440x3200-mono-black-hero.png",
@@ -761,9 +1196,24 @@
    "sha256": "eaa011f67deca58a9a71e38155ac2a652236754ba5edb3a369f37fc184541a43"
   },
   {
-   "path": "wallpapers/phone-1440x3200-primary-dark-corner.png",
+   "path": "wallpapers/phone-1440x3200-primary-dark-corner-bl.png",
    "pixels": "1440x3200",
-   "sha256": "95daf55e18a95ff2f4cc529e41823928a9e724539a76a05527ec95122a7cc1f8"
+   "sha256": "caf9d7b0d2855cf2dad7bf74ea963e0304090ef4d9531eb139eceb7c0c0f7e85"
+  },
+  {
+   "path": "wallpapers/phone-1440x3200-primary-dark-corner-br.png",
+   "pixels": "1440x3200",
+   "sha256": "23606c1529b44eb3785f86bedec64830b7a7b12446d4ddf6f675e558f88b9087"
+  },
+  {
+   "path": "wallpapers/phone-1440x3200-primary-dark-corner-tl.png",
+   "pixels": "1440x3200",
+   "sha256": "52d9cac319a9170f9346b5a17c6e678dae39ab009d6574e6349322a8619902b4"
+  },
+  {
+   "path": "wallpapers/phone-1440x3200-primary-dark-corner-tr.png",
+   "pixels": "1440x3200",
+   "sha256": "2f4b2f4c1baf6d9f906ba6035c863a4fd74303c1414a00bde92a0187c5f9dd25"
   },
   {
    "path": "wallpapers/phone-1440x3200-primary-dark-hero.png",
@@ -771,9 +1221,24 @@
    "sha256": "7608d3691e4c21e179a6ed85a58ed93e95db2902bd4ee68c3d7a08bbc8efe6ab"
   },
   {
-   "path": "wallpapers/phone-1440x3200-primary-light-corner.png",
+   "path": "wallpapers/phone-1440x3200-primary-light-corner-bl.png",
    "pixels": "1440x3200",
-   "sha256": "de273d2318ed9e251d3a660b0f0a1720bd3d7bfb7625e6f723d30a61a056ce43"
+   "sha256": "0488549de636e1c483954d83095653d2a8e619637ae68b889a0cb555128cf1be"
+  },
+  {
+   "path": "wallpapers/phone-1440x3200-primary-light-corner-br.png",
+   "pixels": "1440x3200",
+   "sha256": "09261af4b89f01190d7dfc96dd0aaf4241b0d1818a6afb5743cc62f4f50c3200"
+  },
+  {
+   "path": "wallpapers/phone-1440x3200-primary-light-corner-tl.png",
+   "pixels": "1440x3200",
+   "sha256": "b0a3e95ceec8eb033998ff6ff1d78fcc8c8b300bc3bc7188f6fd554de7e97e44"
+  },
+  {
+   "path": "wallpapers/phone-1440x3200-primary-light-corner-tr.png",
+   "pixels": "1440x3200",
+   "sha256": "e01594220788ab6cf1e768be46327d2bef48c61d235b8b1dddd2c728cf409efd"
   },
   {
    "path": "wallpapers/phone-1440x3200-primary-light-hero.png",
@@ -781,5 +1246,5 @@
    "sha256": "0e5575ae3909924ef70646ec3d7770f321011e5c57bbe195737e50d30a2db008"
   }
  ],
- "count": 156
+ "count": 249
 }

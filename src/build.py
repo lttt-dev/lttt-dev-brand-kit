@@ -119,26 +119,41 @@ def kit(v):
     put_png(k + "extension/icon-128.png", padded_tile(v, 128, 128 if v == "primary" else 126), True)
 
 
+def put_halves(rel, im):
+    """Dual span: also ship each screen's half on its own (-left / -right), for per-monitor wallpaper settings."""
+    W, H = im.size
+    parts = []
+    for side, box in (("left", (0, 0, W // 2, H)), ("right", (W // 2, 0, W, H))):
+        r = rel[:-4] + f"-{side}.png"
+        put_png(r, im.crop(box), True)
+        parts.append(r)
+    wall.HALVES.append({"span": rel, "left": parts[0], "right": parts[1]})
+
+
 def wallpapers():
     for device, W, H in wall.SIZES:
         for v in VARIANTS:
             for t in ("light", "dark"):
-                for mode in ("hero", "corner"):
-                    if mode == "corner" and v == "inverted":
+                for mode in wall.modes(device):
+                    if mode.startswith("corner") and v == "inverted":
                         continue
                     im, boxes = wall.build(device, W, H, v, t, mode)
                     rel = f"wallpapers/{device}-{W}x{H}-{v}-{t}-{mode}.png"
                     put_png(rel, im, True)
+                    if mode == "span":
+                        put_halves(rel, im)
                     wall.REG.append({"path": rel, "device": device, "w": W, "h": H, "variant": v, "theme": t, "mode": mode,
                                      "boxes": boxes})
 
 
 def mono_wallpapers():
     for device, W, H in wall.SIZES:
-        for mode in ("hero", "corner"):
+        for mode in wall.modes(device):
             im, boxes = wall.build_mono(device, W, H, mode)
             rel = f"wallpapers/{device}-{W}x{H}-mono-black-{mode}.png"
             put_png(rel, im, True)
+            if mode == "span":
+                put_halves(rel, im)
             wall.MONO.append({"path": rel, "device": device, "w": W, "h": H, "mode": mode, "boxes": boxes})
 
 
@@ -172,7 +187,7 @@ def main():
     wallpapers()
     mono_wallpapers()
     guide.write(OUT, put_png, put_text, EXPECT)
-    res = check.run(OUT, EXPECT, SVGS, wall.REG, wall.MONO)
+    res = check.run(OUT, EXPECT, SVGS, wall.REG, wall.MONO, wall.HALVES)
     (OUT / "self-check.txt").write_text(res, encoding="utf-8", newline="\n")
     n = manifest() + 1
     print(res)

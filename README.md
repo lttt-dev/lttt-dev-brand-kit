@@ -28,8 +28,10 @@ kit/
     social/           {og,twitter,github-social}-{light,dark}.png, avatar-500.png
     extension/        icon-{16,32,48,128}.png
   inverted/           see above
-  wallpapers/         {phone,pc,dual}-<W>x<H>-<variant>-<theme>-{hero,corner}.png
-                      {phone,pc,dual}-<W>x<H>-mono-black-{hero,corner}.png (only #000000 and #FFFFFF, no grid, no grey)
+  wallpapers/         {phone,pc,dual}-<W>x<H>-<variant>-<theme>-{hero,corner-tl,corner-tr,corner-bl,corner-br}.png
+                      (corner-*: primary only; span: all variants, dual only, one seal split across the two screens;
+                       each span also as -span-left / -span-right, one screen each)
+                      {phone,pc,dual}-<W>x<H>-mono-black-{hero,corner-tl,corner-tr,corner-bl,corner-br}.png (only #000000 and #FFFFFF, no grid, no grey)
   brand-guide.md      rules and do / don't
   brand-guide.png     the guide as one image
   contact-sheet.png   everything at a glance

@@ -82,11 +82,14 @@ ink (inverted). The wordmark is Geist SemiBold, outlined.
 ## Wallpapers
 
 The seal sits on a faint dot grid whose pitch is one seal cell, so the mark and the texture share a unit. `hero` is the seal at about a
-third of the screen height; `corner` is a small seal in a free corner. Phone: mark clear of the top 12%% and bottom 8%%. Dual monitor:
-one image across two screens, one seal per screen, nothing on the seam.
+third of the screen height; `corner-tl`, `corner-tr`, `corner-bl` and `corner-br` put a small seal in the top-left, top-right,
+bottom-left or bottom-right corner (on dual monitor: that corner of each screen). Phone: mark clear of the top 12%% and bottom 8%%. Dual monitor:
+one image across two screens, one seal per screen, nothing on the seam. Dual `span` is the exception: one large seal centred on the
+seam, so each screen shows one half and the two screens together show the whole mark; the seam falls exactly on a cell edge.
+Each span image also comes split into `-span-left` and `-span-right` (one screen each), for setting a wallpaper per monitor.
 
 The `mono-black` set is two colours only: #000000 and #FFFFFF, no grid, no grey, no anti-aliasing. It uses the inverted seal, so the frame
-reads as a white outline, the inside is black and the letters are white. Hero and corner layouts, same sizes as above.
+reads as a white outline, the inside is black and the letters are white. Hero and the four corner layouts, same sizes as above.
 
 ## Do not
 
@@ -284,7 +287,7 @@ def contact_sheet(out):
         x += 620
     y += 360
     x = 40
-    for rel in ("dual-5120x1440-primary-dark-hero.png", "dual-5120x1440-inverted-light-hero.png", "dual-7680x2160-primary-light-corner.png"):
+    for rel in ("dual-5120x1440-primary-dark-hero.png", "dual-5120x1440-inverted-light-hero.png", "dual-5120x1440-primary-dark-span.png"):
         t = Image.open(out / "wallpapers" / rel)
         t.thumbnail((820, 300))
         paste(t, x, y)
@@ -292,7 +295,7 @@ def contact_sheet(out):
     y += 320
     x = 40
     for rel in ("phone-1179x2556-primary-light-hero.png", "phone-1179x2556-primary-dark-hero.png", "phone-1179x2556-inverted-light-hero.png",
-                "phone-1179x2556-inverted-dark-hero.png", "phone-1440x3200-primary-dark-corner.png", "phone-1440x3200-primary-light-corner.png"):
+                "phone-1179x2556-inverted-dark-hero.png", "phone-1440x3200-primary-dark-corner-br.png", "phone-1440x3200-primary-light-corner-tl.png"):
         t = Image.open(out / "wallpapers" / rel)
         t.thumbnail((340, 700))
         paste(t, x, y)

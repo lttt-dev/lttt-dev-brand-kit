@@ -4,7 +4,24 @@ import struct
 from core import *
 from PIL import ImageChops
 
-def run(out, expect, svgs, reg, mono):
+def corner_ok(mode, boxes, device, W, H):
+    """corner-xy: every declared box lies wholly in that corner's quadrant of its screen (half on dual)."""
+    if not mode.startswith("corner-"):
+        return True
+    k = mode[-2:]
+    halves = [(0, W)] if device != "dual" else [(0, W // 2), (W // 2, W)]
+    if len(boxes) != len(halves):
+        return False
+    for (x0, y0, x1, y1), (a, b) in zip(boxes, halves):
+        mid = (a + b) / 2
+        if (k[1] == "l" and not (x0 >= a and x1 <= mid)) or (k[1] == "r" and not (x0 >= mid and x1 <= b)):
+            return False
+        if (k[0] == "t" and not (y0 >= 0 and y1 <= H / 2)) or (k[0] == "b" and not (y0 >= H / 2 and y1 <= H)):
+            return False
+    return True
+
+
+def run(out, expect, svgs, reg, mono, halves):
     lines, bad = [], 0
 
     def ok(cond, msg):
@@ -89,7 +106,13 @@ def run(out, expect, svgs, reg, mono):
             ink = hexrgb(WHITE)
         from PIL import ImageChops
         diff = ImageChops.difference(im, Image.new("RGB", im.size, ink)).convert("L").point(lambda v: 255 if v == 0 else 0)
-        if r["device"] == "dual":
+        if r["mode"] == "span":
+            seam = W // 2
+            if len(r["boxes"]) != 1 or r["boxes"][0][0] + r["boxes"][0][2] != W:
+                wbad.append((r["path"], "span: mark not centred on the seam"))
+            if diff.crop((0, 0, seam, H)).getbbox() is None or diff.crop((seam, 0, W, H)).getbbox() is None:
+                wbad.append((r["path"], "span: a half has no ink"))
+        elif r["device"] == "dual":
             seam = W // 2
             for half, (a, b) in enumerate(((0, seam), (seam, W))):
                 bb = diff.crop((a, 0, b, H)).getbbox()
@@ -109,7 +132,9 @@ def run(out, expect, svgs, reg, mono):
             bb = diff.getbbox()
             if bb is None or bb[1] < 0.12 * H or bb[3] > 0.92 * H:
                 wbad.append((r["path"], f"phone mark {bb} outside safe band"))
-    ok(not wbad, f"{len(reg)} wallpapers: exact size; dual: one mark per half, none on the seam; phone: mark within 12%..92% of the height" + ("" if not wbad else f" {wbad[:4]}"))
+        if not corner_ok(r["mode"], r["boxes"], r["device"], W, H):
+            wbad.append((r["path"], "mark not in its named corner"))
+    ok(not wbad, f"{len(reg)} wallpapers: exact size; dual: one mark per half, none on the seam (span: one mark centred on the seam); phone: mark within 12%..92% of the height; corner-xy: mark in that corner of each screen" + ("" if not wbad else f" {wbad[:4]}"))
     # mono wallpapers: exactly two colours, mark inside the frame, one mark per half on dual
     mbad = []
     for r in mono:
@@ -124,13 +149,36 @@ def run(out, expect, svgs, reg, mono):
                 mbad.append((r["path"], "mark outside canvas"))
         if r["device"] == "dual":
             seam = r["w"] // 2
-            if any(b[0] < seam < b[2] for b in r["boxes"]) or len(r["boxes"]) != 2:
+            if r["mode"] == "span":
+                if len(r["boxes"]) != 1 or r["boxes"][0][0] + r["boxes"][0][2] != r["w"]:
+                    mbad.append((r["path"], "span: mark not centred on the seam"))
+            elif any(b[0] < seam < b[2] for b in r["boxes"]) or len(r["boxes"]) != 2:
                 mbad.append((r["path"], "dual layout"))
-        if r["device"] == "phone" and r["mode"] == "hero":
+        if not corner_ok(r["mode"], r["boxes"], r["device"], r["w"], r["h"]):
+            mbad.append((r["path"], "mark not in its named corner"))
+        if r["device"] == "phone":
             bb = ImageChops.difference(im, Image.new("RGB", im.size, (0, 0, 0))).getbbox()
             if bb is None or bb[1] < 0.12 * r["h"] or bb[3] > 0.92 * r["h"]:
                 mbad.append((r["path"], f"phone mark {bb} outside safe band"))
     ok(bool(mono) and not mbad, f"{len(mono)} mono wallpapers: exact size, only #000000 and #FFFFFF pixels (no anti-aliasing, no grey)" + ("" if not mbad else f" {mbad[:4]}"))
+    # span halves: left + right side by side are exactly the span image, each half carries ink
+    hbad = []
+    for r in halves:
+        full = Image.open(out / r["span"]).convert("RGB")
+        L = Image.open(out / r["left"]).convert("RGB")
+        R = Image.open(out / r["right"]).convert("RGB")
+        W, H = full.size
+        if L.size != (W // 2, H) or R.size != (W - W // 2, H):
+            hbad.append((r["span"], "half size"))
+            continue
+        joined = Image.new("RGB", (W, H))
+        joined.paste(L, (0, 0))
+        joined.paste(R, (W // 2, 0))
+        if ImageChops.difference(joined, full).getbbox() is not None:
+            hbad.append((r["span"], "halves do not rebuild the span"))
+        if any(len(h.getcolors(maxcolors=1 << 16) or [0, 0]) < 2 for h in (L, R)):
+            hbad.append((r["span"], "a half is blank"))
+    ok(bool(halves) and not hbad, f"{len(halves)} dual span images split into -left / -right halves that rebuild the span pixel for pixel" + ("" if not hbad else f" {hbad[:4]}"))
     lines.append("")
     lines.append(f"RESULT: {'ALL PASS' if bad == 0 else str(bad) + ' FAIL'}")
     return "\n".join(lines) + "\n"
